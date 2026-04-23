@@ -1,0 +1,35 @@
+# Maven / Java build output
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven helper files
+.mvn/timing.properties
+dependency-reduced-pom.xml
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and local runtime files
+*.log
+*.pid
+*.tmp
+
+# Local environment overrides
+.env
+.env.*
+.testcontainers.properties
